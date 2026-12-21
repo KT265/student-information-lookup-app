@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_admin_students"
+        android:icon="@drawable/ic_students"
+        android:title="@string/tab_students" />
+    <item
+        android:id="@+id/nav_admin_grades"
+        android:icon="@drawable/ic_grades"
+        android:title="@string/tab_grades" />
+    <item
+        android:id="@+id/nav_admin_tuition"
+        android:icon="@drawable/ic_tuition"
+        android:title="@string/tab_tuition" />
+    <item
+        android:id="@+id/nav_admin_feedback"
+        android:icon="@drawable/ic_feedback"
+        android:title="@string/tab_reconcile" />
+    <item
+        android:id="@+id/nav_admin_exams"
+        android:icon="@drawable/ic_exams"
+        android:title="@string/tab_exams" />
+</menu>

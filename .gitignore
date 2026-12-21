@@ -1,0 +1,19 @@
+# Android / Gradle
+*.iml
+.gradle/
+local.properties
+/local.properties
+.idea/
+/.idea/
+build/
+/build
+app/build/
+/captures
+captures/
+.externalNativeBuild
+.cxx
+.DS_Store
+
+# Backend (Node.js)
+backend/node_modules/
+backend/.env

@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">Tra cứu Sinh viên</string>
+
+    <!-- Common Actions -->
+    <string name="action_admin">Admin</string>
+    <string name="action_logout">Đăng xuất</string>
+    <string name="action_back">Quay lại</string>
+    <string name="action_login_temp">Đăng nhập (Vào Admin)</string>
+
+    <!-- Client Tabs -->
+    <string name="tab_students">Sinh viên</string>
+    <string name="tab_grades">Điểm</string>
+    <string name="tab_tuition">Học phí</string>
+    <string name="tab_exams">Lịch thi</string>
+    <string name="tab_feedback">Phản hồi</string>
+
+    <!-- Admin Tabs -->
+    <string name="tab_reconcile">Tra soát</string>
+
+    <!-- Status Labels -->
+    <string name="status_unpaid">Chưa đóng</string>
+    <string name="status_paid">Đã đóng</string>
+    <string name="status_overdue">Quá hạn</string>
+    <string name="status_pending">Chờ xử lý</string>
+    <string name="status_handled">Đã xử lý</string>
+</resources>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Shared Minimalist Design System (Stitch: University Student Lookup App) -->
+    <color name="surface_white">#FFFFFF</color>
+    <color name="bg_app">#F6F7F9</color>
+    <color name="primary_navy">#1E40AF</color>
+    <color name="primary_navy_soft">#EFF6FF</color>
+    <color name="text_primary">#1F2937</color>
+    <color name="text_secondary">#6B7280</color>
+    <color name="border_subtle">#E5E7EB</color>
+
+    <!-- Soft Status Colors -->
+    <color name="status_amber_bg">#FEF3C7</color>
+    <color name="status_amber_text">#B45309</color>
+    <color name="status_green_bg">#DCFCE7</color>
+    <color name="status_green_text">#15803D</color>
+    <color name="status_red_bg">#FEE2E2</color>
+    <color name="status_red_text">#B91C1C</color>
+</resources>
