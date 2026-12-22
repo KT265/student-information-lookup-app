@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Admin Shell -->
+    <string name="admin_title_default">Admin • Sinh viên</string>
+
+    <!-- Screen 1: Admin Login -->
+    <string name="admin_login_title">Đăng nhập Quản trị</string>
+    <string name="admin_login_subtitle">Dành cho quản trị viên hệ thống</string>
+    <string name="admin_login_username_label">Tên đăng nhập</string>
+    <string name="admin_login_username_hint">Nhập tên đăng nhập</string>
+    <string name="admin_login_password_label">Mật khẩu</string>
+    <string name="admin_login_password_hint">Nhập mật khẩu</string>
+    <string name="admin_login_submit">Đăng nhập</string>
+    <string name="admin_cd_toggle_password">Hiện hoặc ẩn mật khẩu</string>
+
+    <!-- Screen 2: Admin Students List -->
+    <string name="admin_students_search_hint">Tìm kiếm theo MSV hoặc tên...</string>
+    <string name="admin_students_add_cd">Thêm sinh viên mới</string>
+    <string name="admin_student_edit_cd">Chỉnh sửa sinh viên</string>
+    <string name="admin_student_delete_cd">Xóa sinh viên</string>
+    <string name="admin_student_meta_format">%1$s • %2$s</string>
+
+    <!-- Screen 3: Admin Student Form -->
+    <string name="admin_student_form_title_add">Thêm sinh viên mới</string>
+    <string name="admin_student_form_title_edit">Chỉnh sửa sinh viên</string>
+    <string name="admin_student_code_label">Mã sinh viên (MSV) <font color="#DC2626">*</font></string>
+    <string name="admin_student_code_hint">Ví dụ: 20210045</string>
+    <string name="admin_student_name_label">Họ và tên <font color="#DC2626">*</font></string>
+    <string name="admin_student_name_hint">Ví dụ: Nguyễn Văn An</string>
+    <string name="admin_student_dob_label">Ngày sinh</string>
+    <string name="admin_student_dob_hint">DD/MM/YYYY</string>
+    <string name="admin_student_gender_label">Giới tính</string>
+    <string name="admin_gender_male">Nam</string>
+    <string name="admin_gender_female">Nữ</string>
+    <string name="admin_gender_other">Khác</string>
+    <string name="admin_student_class_label">Lớp <font color="#DC2626">*</font></string>
+    <string name="admin_student_class_hint">Ví dụ: CNTT-K66A</string>
+    <string name="admin_student_major_label">Khoa / Ngành</string>
+    <string name="admin_student_major_hint">Ví dụ: Công nghệ thông tin</string>
+    <string name="admin_student_email_label">Email</string>
+    <string name="admin_student_email_hint">Ví dụ: an.nv210045@sis.edu.vn</string>
+    <string name="admin_student_phone_label">Số điện thoại</string>
+    <string name="admin_student_phone_hint">Ví dụ: 0912345678</string>
+    <string name="admin_required_fields_note">Các trường đánh dấu <font color="#DC2626">*</font> là bắt buộc.</string>
+    <string name="admin_action_cancel">Hủy</string>
+    <string name="admin_action_save_student">Lưu thông tin</string>
+
+    <!-- Screen 4: Admin Grades & Grade Form Dialog -->
+    <string name="admin_grades_selector_hint">Chọn hoặc nhập MSV (VD: SV001 - Nguyễn Văn An)</string>
+    <string name="admin_grades_selected_student_default">Nguyễn Văn An • SV001 • CNTT01</string>
+    <string name="admin_grades_selected_student_format">%1$s • %2$s • %3$s</string>
+    <string name="admin_grades_count_format">%1$d môn</string>
+    <string name="admin_grades_add_cd">Thêm điểm môn học</string>
+    <string name="admin_grade_credits_format">%1$d tín chỉ</string>
+    <string name="admin_grade_edit_cd">Chỉnh sửa điểm</string>
+    <string name="admin_grade_delete_cd">Xóa điểm</string>
+    <string name="admin_grade_dialog_title_add">Thêm điểm môn học</string>
+    <string name="admin_grade_dialog_title_edit">Chỉnh sửa điểm môn học</string>
+    <string name="admin_grade_dialog_close_cd">Đóng</string>
+    <string name="admin_grade_subject_label">Tên môn học</string>
+    <string name="admin_grade_subject_hint">VD: Lập trình Web</string>
+    <string name="admin_grade_credits_label">Số tín chỉ</string>
+    <string name="admin_grade_credits_hint">3</string>
+    <string name="admin_grade_score_label">Điểm số (0-10)</string>
+    <string name="admin_grade_score_hint">8.5</string>
+    <string name="admin_action_save_grade">Lưu điểm</string>
+</resources>
