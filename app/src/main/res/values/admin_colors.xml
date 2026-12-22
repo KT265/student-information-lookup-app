@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Member 2 (feat/admin-academic) Stitch Design Tokens -->
+    <color name="admin_pill_blue">#E0E7FF</color>
+    <color name="admin_input_stroke">#D1D5DB</color>
+    <color name="admin_delete_red">#DC2626</color>
+    <color name="admin_edit_gray">#374151</color>
+    <color name="admin_badge_bg">#F3F4F6</color>
+    <color name="admin_hint_gray">#9CA3AF</color>
+    <color name="admin_label_text">#444653</color>
+</resources>

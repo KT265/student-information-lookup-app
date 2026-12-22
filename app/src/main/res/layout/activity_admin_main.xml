@@ -15,26 +15,39 @@
         android:gravity="center_vertical"
         android:orientation="horizontal"
         android:paddingStart="16dp"
-        android:paddingEnd="8dp">
+        android:paddingEnd="12dp">
 
         <TextView
             android:id="@+id/tv_admin_title"
             android:layout_width="0dp"
             android:layout_height="wrap_content"
             android:layout_weight="1"
-            android:text="Admin • Sinh viên"
+            android:text="@string/admin_title_default"
             android:textColor="@color/text_primary"
             android:textSize="18sp"
             android:textStyle="bold" />
 
-        <ImageButton
+        <com.google.android.material.button.MaterialButton
             android:id="@+id/btn_logout"
-            android:layout_width="40dp"
+            style="@style/Widget.Material3.Button.TextButton"
+            android:layout_width="wrap_content"
             android:layout_height="40dp"
-            android:background="?attr/selectableItemBackgroundBorderless"
             android:contentDescription="@string/action_logout"
-            android:src="@drawable/ic_logout"
-            app:tint="@color/text_primary" />
+            android:insetTop="0dp"
+            android:insetBottom="0dp"
+            android:minWidth="0dp"
+            android:minHeight="0dp"
+            android:paddingStart="8dp"
+            android:paddingEnd="8dp"
+            android:text="@string/action_logout"
+            android:textAllCaps="false"
+            android:textColor="@color/text_secondary"
+            android:textSize="14sp"
+            app:icon="@drawable/ic_logout"
+            app:iconGravity="textEnd"
+            app:iconPadding="6dp"
+            app:iconSize="18dp"
+            app:iconTint="@color/text_secondary" />
     </LinearLayout>
 
     <View
@@ -60,9 +73,9 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:background="@color/surface_white"
-        app:itemActiveIndicatorStyle="@null"
-        app:itemIconTint="@color/primary_navy"
-        app:itemTextColor="@color/text_primary"
+        app:itemActiveIndicatorStyle="@style/Widget.App.Admin.BottomNavigationView.ActiveIndicator"
+        app:itemIconTint="@color/admin_bottom_nav_color"
+        app:itemTextColor="@color/admin_bottom_nav_color"
         app:labelVisibilityMode="labeled"
         app:menu="@menu/menu_admin_bottom_nav" />
 
