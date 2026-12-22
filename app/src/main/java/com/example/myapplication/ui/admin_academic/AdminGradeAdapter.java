@@ -12,7 +12,6 @@ import com.example.myapplication.model.Grade;
 
 import java.util.ArrayList;
 import java.util.List;
-import java.util.Locale;
 
 /**
  * Member 2 (feat/admin-academic): RecyclerView adapter for Admin Grades List.
@@ -21,6 +20,8 @@ public class AdminGradeAdapter extends RecyclerView.Adapter<AdminGradeAdapter.Gr
 
     public interface OnGradeActionListener {
         void onEditClick(@NonNull Grade grade);
+
+        void onDeleteClick(@NonNull Grade grade);
     }
 
     private final List<Grade> grades = new ArrayList<>();
@@ -30,6 +31,12 @@ public class AdminGradeAdapter extends RecyclerView.Adapter<AdminGradeAdapter.Gr
                              @NonNull OnGradeActionListener listener) {
         this.grades.addAll(initialGrades);
         this.listener = listener;
+    }
+
+    public void setGrades(@NonNull List<Grade> newGrades) {
+        grades.clear();
+        grades.addAll(newGrades);
+        notifyDataSetChanged();
     }
 
     @NonNull
@@ -64,11 +71,10 @@ public class AdminGradeAdapter extends RecyclerView.Adapter<AdminGradeAdapter.Gr
                     R.string.admin_grade_credits_format,
                     grade.getCredits());
             binding.tvSubjectCredits.setText(creditsText);
-            binding.tvGradeScore.setText(String.format(Locale.US, "%.1f", grade.getScore()));
+            binding.tvGradeScore.setText(ApiErrorUtils.formatScore(grade.getScore()));
 
             binding.btnEditGrade.setOnClickListener(v -> listener.onEditClick(grade));
-            // Delete stays visual-only in UI cloning phase
-            binding.btnDeleteGrade.setOnClickListener(null);
+            binding.btnDeleteGrade.setOnClickListener(v -> listener.onDeleteClick(grade));
         }
     }
 }

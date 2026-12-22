@@ -20,6 +20,8 @@ public class AdminStudentAdapter extends RecyclerView.Adapter<AdminStudentAdapte
 
     public interface OnStudentActionListener {
         void onEditClick(@NonNull Student student);
+
+        void onDeleteClick(@NonNull Student student);
     }
 
     private final List<Student> students = new ArrayList<>();
@@ -29,6 +31,12 @@ public class AdminStudentAdapter extends RecyclerView.Adapter<AdminStudentAdapte
                                @NonNull OnStudentActionListener listener) {
         this.students.addAll(initialStudents);
         this.listener = listener;
+    }
+
+    public void setStudents(@NonNull List<Student> newStudents) {
+        students.clear();
+        students.addAll(newStudents);
+        notifyDataSetChanged();
     }
 
     @NonNull
@@ -66,8 +74,7 @@ public class AdminStudentAdapter extends RecyclerView.Adapter<AdminStudentAdapte
             binding.tvStudentMeta.setText(meta);
 
             binding.btnEditStudent.setOnClickListener(v -> listener.onEditClick(student));
-            // Delete stays visual-only in UI cloning phase
-            binding.btnDeleteStudent.setOnClickListener(null);
+            binding.btnDeleteStudent.setOnClickListener(v -> listener.onDeleteClick(student));
         }
     }
 }
