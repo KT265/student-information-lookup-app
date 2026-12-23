@@ -22,6 +22,8 @@ public class AdminTuitionAdapter extends RecyclerView.Adapter<AdminTuitionAdapte
         void onReconcile(TuitionFee fee);
 
         void onDelete(TuitionFee fee);
+
+        void onEdit(TuitionFee fee);
     }
 
     private final List<TuitionFee> items = new ArrayList<>();
@@ -79,6 +81,7 @@ public class AdminTuitionAdapter extends RecyclerView.Adapter<AdminTuitionAdapte
         h.b.tvStatus.setBackgroundResource(bg);
 
         h.b.btnReconcile.setOnClickListener(v -> listener.onReconcile(fee));
+        h.b.btnEdit.setOnClickListener(v -> listener.onEdit(fee));
         h.b.btnDelete.setOnClickListener(v -> listener.onDelete(fee));
     }
 

@@ -47,6 +47,13 @@
             android:textColor="@color/status_red_text" />
 
         <Button
+            android:id="@+id/btn_edit"
+            style="@style/Widget.Material3.Button.TextButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Sửa" />
+
+        <Button
             android:id="@+id/btn_reconcile"
             style="@style/Widget.Material3.Button.TextButton"
             android:layout_width="wrap_content"

@@ -141,6 +141,16 @@ public class AdminTuitionFragment extends Fragment implements AdminTuitionAdapte
                 .show();
     }
 
+    @Override
+    public void onEdit(TuitionFee fee) {
+        startActivity(new Intent(requireContext(), AdminCreateTuitionActivity.class)
+                .putExtra("fee_id", fee.getFeeId())
+                .putExtra("student_code", fee.getStudentCode())
+                .putExtra("title", fee.getTitle())
+                .putExtra("amount", fee.getAmount())
+                .putExtra("due_date", fee.getDueDate()));
+    }
+
     // Gọi API thay đổi dữ liệu rồi tải lại danh sách
     private <T> void send(Call<ApiResponse<T>> request) {
         request.enqueue(new Callback<ApiResponse<T>>() {
