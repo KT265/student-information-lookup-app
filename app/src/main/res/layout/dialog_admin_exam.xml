@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:orientation="vertical" android:paddingHorizontal="24dp">
+    <EditText android:id="@+id/edt_subject"
+        android:layout_width="match_parent" android:layout_height="52dp"
+        android:hint="Mã môn (1 đến 6)" android:inputType="number" android:maxLength="6" />
+    <EditText android:id="@+id/edt_class"
+        android:layout_width="match_parent" android:layout_height="52dp"
+        android:hint="Mã lớp" android:inputType="textCapCharacters" />
+    <EditText android:id="@+id/edt_date"
+        android:layout_width="match_parent" android:layout_height="52dp"
+        android:hint="Ngày thi" android:focusable="false" />
+    <EditText android:id="@+id/edt_time"
+        android:layout_width="match_parent" android:layout_height="52dp"
+        android:hint="Giờ thi" android:focusable="false" />
+    <EditText android:id="@+id/edt_room"
+        android:layout_width="match_parent" android:layout_height="52dp"
+        android:hint="Phòng thi" android:inputType="textCapCharacters" android:maxLength="50" />
+</LinearLayout>
