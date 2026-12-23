@@ -40,6 +40,6 @@ app.use((err, req, res, next) => {
   return fail(res, err.message || 'Internal Server Error', 500);
 });
 
-app.listen(PORT, () => {
-  console.log(`Server running at http://localhost:${PORT}`);
+app.listen(PORT, '0.0.0.0', () => {
+  console.log(`Server running at http://0.0.0.0:${PORT}`);
 });
