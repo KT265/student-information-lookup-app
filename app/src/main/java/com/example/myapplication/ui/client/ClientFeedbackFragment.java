@@ -25,9 +25,7 @@ import retrofit2.Call;
 import retrofit2.Callback;
 import retrofit2.Response;
 
-/**
- * Member 1 (feat/client): Placeholder screen for student feedback submission.
- */
+
 public class ClientFeedbackFragment extends Fragment {
 
     private FragmentClientFeedbackBinding binding;
@@ -54,11 +52,9 @@ public class ClientFeedbackFragment extends Fragment {
         binding.lvFeedback.setAdapter(adapter);
         binding.typeGroup.check(R.id.rb_tuition);
 
-        // Gán sự kiện gửi phản hồi
         binding.btnSend.setOnClickListener(v -> sendFeedback());
     }
 
-    // Hàm lấy danh sách phản hồi
     private void loadFeedback(String studentCode) {
         if (listCall != null) {
             listCall.cancel();
@@ -119,7 +115,6 @@ public class ClientFeedbackFragment extends Fragment {
         });
     }
 
-    // Hàm gửi yêu cầu phản hồi
     private void sendFeedback() {
         String studentCode = binding.etStudentCode.getText().toString().trim();
         String content = binding.etContent.getText().toString().trim();
@@ -134,7 +129,6 @@ public class ClientFeedbackFragment extends Fragment {
             return;
         }
 
-        // Xác định loại yêu cầu
         String requestType;
         if (binding.typeGroup.getCheckedRadioButtonId() == R.id.rb_tuition) {
             requestType = "HOC_PHI";
@@ -147,7 +141,6 @@ public class ClientFeedbackFragment extends Fragment {
             listCall.cancel();
         }
 
-        // Dữ liệu gửi lên API
         Map<String, Object> data = new HashMap<>();
 
         data.put("student_code", studentCode);
@@ -193,7 +186,6 @@ public class ClientFeedbackFragment extends Fragment {
         });
     }
 
-    // Hàm khóa form khi gửi yêu cầu
     private void setFormEnabled(boolean enabled) {
 
         binding.btnSend.setEnabled(enabled);
@@ -203,7 +195,6 @@ public class ClientFeedbackFragment extends Fragment {
         binding.rbGrade.setEnabled(enabled);
     }
 
-    // Hàm hiển thị thông báo
     private void showStatus(String message) {
         binding.tvStatus.setText(message);
         binding.tvStatus.setVisibility(message.isEmpty() ? View.GONE : View.VISIBLE);

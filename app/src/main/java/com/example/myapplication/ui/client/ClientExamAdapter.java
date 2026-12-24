@@ -42,7 +42,6 @@ public class ClientExamAdapter extends ArrayAdapter<ExamSchedule> {
         return convertView;
     }
 
-    // Hàm định dạng ngày
     private String formatDate(String date) {
         if (date == null || date.isEmpty()) {
             return "—";
@@ -56,7 +55,6 @@ public class ClientExamAdapter extends ArrayAdapter<ExamSchedule> {
         return date;
     }
 
-    // Hàm định dạng thời gian
     private String formatTime(String time) {
         if (time == null || time.isEmpty()) {
             return "—";

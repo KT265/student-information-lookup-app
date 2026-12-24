@@ -9,7 +9,6 @@
     android:orientation="vertical"
     android:background="@color/bg_app">
 
-    <!-- Header -->
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="56dp"
@@ -58,7 +57,6 @@
                 android:gravity="center"
                 android:visibility="gone" />
 
-            <!-- Thông tin đại diện sinh viên -->
             <com.google.android.material.card.MaterialCardView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -125,7 +123,6 @@
 
             </com.google.android.material.card.MaterialCardView>
 
-            <!-- Thông tin chi tiết -->
             <com.google.android.material.card.MaterialCardView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -255,69 +252,7 @@
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:layout_marginTop="20dp">
-
-                <com.google.android.material.button.MaterialButton
-                    android:id="@+id/btn_view_grades"
-                    style="@style/Widget.MaterialComponents.Button.OutlinedButton"
-                    android:layout_width="0dp"
-                    android:layout_height="48dp"
-                    android:layout_weight="1"
-                    android:insetTop="0dp"
-                    android:insetBottom="0dp"
-                    android:paddingHorizontal="4dp"
-                    android:text="Xem điểm thi"
-                    android:textColor="@color/primary_navy"
-                    android:textSize="12sp"
-                    android:maxLines="1"
-                    android:textAllCaps="false"
-                    app:backgroundTint="@color/white"
-                    app:cornerRadius="8dp"
-                    app:strokeColor="@color/border_subtle"
-                    app:strokeWidth="1dp"/>
-
-                <com.google.android.material.button.MaterialButton
-                    android:id="@+id/btn_view_tuition"
-                    style="@style/Widget.MaterialComponents.Button.OutlinedButton"
-                    android:background="@color/white"
-                    android:layout_width="0dp"
-                    android:layout_height="48dp"
-                    android:layout_weight="1"
-                    android:layout_marginHorizontal="8dp"
-                    android:insetTop="0dp"
-                    android:insetBottom="0dp"
-                    android:paddingHorizontal="4dp"
-                    android:text="Xem học phí"
-                    android:textAllCaps="false"
-                    android:textColor="@color/primary_navy"
-                    android:textSize="12sp"
-                    android:maxLines="1"
-                    app:backgroundTint="@color/white"
-                    app:cornerRadius="8dp"
-                    app:strokeColor="@color/border_subtle"
-                    app:strokeWidth="1dp"/>
-
-                <com.google.android.material.button.MaterialButton
-                    android:id="@+id/btn_view_schedule"
-                    style="@style/Widget.MaterialComponents.Button.OutlinedButton"
-                    android:background="@color/white"
-                    android:layout_width="0dp"
-                    android:layout_height="48dp"
-                    android:layout_weight="1"
-                    android:insetTop="0dp"
-                    android:insetBottom="0dp"
-                    android:paddingHorizontal="4dp"
-                    android:text="Xem lịch thi"
-                    android:textAllCaps="false"
-                    android:textColor="@color/primary_navy"
-                    android:textSize="12sp"
-                    android:maxLines="1"
-                    app:backgroundTint="@color/white"
-                    app:cornerRadius="8dp"
-                    app:strokeColor="@color/border_subtle"
-                    app:strokeWidth="1dp"/>
-
-            </LinearLayout>
+                android:layout_marginTop="20dp"/>
 
         </LinearLayout>
 

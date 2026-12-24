@@ -7,7 +7,6 @@
     android:background="@color/bg_app"
     android:orientation="vertical">
 
-    <!-- Flat White Top App Bar -->
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="56dp"
@@ -54,7 +53,6 @@
         android:layout_height="1dp"
         android:background="@color/border_subtle" />
 
-    <!-- Fragment Container -->
     <FrameLayout
         android:id="@+id/client_fragment_container"
         android:layout_width="match_parent"
@@ -66,7 +64,6 @@
         android:layout_height="1dp"
         android:background="@color/border_subtle" />
 
-    <!-- 5-tab Bottom Navigation -->
     <com.google.android.material.bottomnavigation.BottomNavigationView
         android:id="@+id/client_bottom_nav"
         android:layout_width="match_parent"

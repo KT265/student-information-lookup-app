@@ -10,7 +10,6 @@
     android:padding="16dp"
     android:focusableInTouchMode="true">
 
-    <!-- Form gửi phản hồi -->
     <com.google.android.material.card.MaterialCardView
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
@@ -123,7 +122,6 @@
 
     </com.google.android.material.card.MaterialCardView>
 
-    <!-- Lịch sử phản hồi -->
     <TextView
         android:layout_width="match_parent"
         android:layout_height="wrap_content"

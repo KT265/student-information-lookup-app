@@ -22,9 +22,6 @@ import retrofit2.Call;
 import retrofit2.Callback;
 import retrofit2.Response;
 
-/**
- * Member 1 (feat/client): Placeholder screen for student search/list.
- */
 public class ClientStudentsFragment extends Fragment {
     private FragmentClientStudentsBinding binding;
         private ArrayList<Student> studentList = new ArrayList<>();
@@ -43,16 +40,12 @@ public class ClientStudentsFragment extends Fragment {
     public void onViewCreated(@NonNull View view, @Nullable Bundle savedInstanceState) {
         super.onViewCreated(view, savedInstanceState);
 
-        // Khởi tạo adapter
         adapter = new ClientStudentAdapter(requireContext(), studentList);
         binding.lvStudents.setAdapter(adapter);
-        // Hiển thị danh sách student
         loadStudents("");
 
-        // Gán sự kiện tìm kiếm
         binding.btnSearch.setOnClickListener(v -> searchStudents());
 
-        // Gán sự kiện xem thông tin chi tiết sinh viên
         binding.lvStudents.setOnItemClickListener((parent, itemView, position, id) -> {
             Student student = studentList.get(position);
             Intent intent = new Intent(requireContext(), ClientStudentDetailActivity.class);
@@ -61,13 +54,11 @@ public class ClientStudentsFragment extends Fragment {
         });
     }
 
-    // Hàm tìm kiếm sinh viên
     private void searchStudents() {
         String keyword = binding.etKeyword.getText().toString().trim();
         loadStudents(keyword);
     }
 
-    // Hàm lấy danh sách sinh viên từ API
     private void loadStudents(String keyword){
         if (pendingCall != null) {
             pendingCall.cancel();
@@ -106,13 +97,11 @@ public class ClientStudentsFragment extends Fragment {
                 adapter.notifyDataSetChanged();
 
                 String errorDetail = throwable.getMessage() != null ? throwable.getMessage() : "Lỗi không xác định";
-                showStatus("Lỗi kết nối: " + errorDetail);
-                //showStatus("Không thể kế nối tới máy chủ!");
+                showStatus("Không thể kế nối tới máy chủ!");
             }
         });
     }
 
-    // Hàm hiển thị thông báo
     private void showStatus(String message) {
         binding.tvStatus.setText(message);
         binding.tvStatus.setVisibility(message.isEmpty() ? View.GONE : View.VISIBLE);
