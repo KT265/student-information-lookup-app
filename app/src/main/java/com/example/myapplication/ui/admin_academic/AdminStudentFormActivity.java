@@ -37,10 +37,6 @@ import retrofit2.Call;
 import retrofit2.Callback;
 import retrofit2.Response;
 
-/**
- * Member 2 (feat/admin-academic): Add/Edit student form wired to classes dropdown, DatePickerDialog,
- * and POST/PUT /api/admin/students.
- */
 public class AdminStudentFormActivity extends AppCompatActivity {
 
     public static final String EXTRA_IS_EDIT = "extra_is_edit";

@@ -37,9 +37,6 @@ import retrofit2.Call;
 import retrofit2.Callback;
 import retrofit2.Response;
 
-/**
- * Member 2 (feat/admin-academic): Admin Grades Management wired to students, subjects, and grade CRUD.
- */
 public class AdminGradesFragment extends Fragment {
 
     private FragmentAdminGradesBinding binding;

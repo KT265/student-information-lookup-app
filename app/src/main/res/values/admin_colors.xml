@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- Member 2 (feat/admin-academic) Stitch Design Tokens -->
     <color name="admin_pill_blue">#E0E7FF</color>
     <color name="admin_input_stroke">#D1D5DB</color>
     <color name="admin_delete_red">#DC2626</color>

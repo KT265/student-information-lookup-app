@@ -7,7 +7,6 @@
     android:background="@color/bg_app"
     android:orientation="vertical">
 
-    <!-- Top App Bar -->
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="56dp"
@@ -45,7 +44,6 @@
         android:layout_height="1dp"
         android:background="@color/border_subtle" />
 
-    <!-- Scrollable Form Body -->
     <ScrollView
         android:layout_width="match_parent"
         android:layout_height="0dp"
@@ -58,7 +56,6 @@
             android:orientation="vertical"
             android:padding="16dp">
 
-            <!-- Card 1: Basic Student Info -->
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -115,7 +112,6 @@
                     android:textColorHint="@color/admin_hint_gray"
                     android:textSize="14sp" />
 
-                <!-- 2-Column Row: DOB & Gender -->
                 <LinearLayout
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
@@ -214,7 +210,6 @@
                 </LinearLayout>
             </LinearLayout>
 
-            <!-- Card 2: Academic & Contact Info -->
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -340,7 +335,6 @@
         android:layout_height="1dp"
         android:background="@color/border_subtle" />
 
-    <!-- Sticky White Bottom Action Bar -->
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"

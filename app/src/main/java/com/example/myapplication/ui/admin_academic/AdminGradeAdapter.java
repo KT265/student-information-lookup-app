@@ -13,9 +13,6 @@ import com.example.myapplication.model.Grade;
 import java.util.ArrayList;
 import java.util.List;
 
-/**
- * Member 2 (feat/admin-academic): RecyclerView adapter for Admin Grades List.
- */
 public class AdminGradeAdapter extends RecyclerView.Adapter<AdminGradeAdapter.GradeViewHolder> {
 
     public interface OnGradeActionListener {

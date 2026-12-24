@@ -13,9 +13,6 @@ import com.example.myapplication.model.Student;
 import java.util.ArrayList;
 import java.util.List;
 
-/**
- * Member 2 (feat/admin-academic): RecyclerView adapter for Admin Students List.
- */
 public class AdminStudentAdapter extends RecyclerView.Adapter<AdminStudentAdapter.StudentViewHolder> {
 
     public interface OnStudentActionListener {
