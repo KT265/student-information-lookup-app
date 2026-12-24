@@ -24,9 +24,6 @@ import retrofit2.Call;
 import retrofit2.Callback;
 import retrofit2.Response;
 
-/**
- * Member 1 (feat/client): Placeholder screen for tuition lookup.
- */
 public class ClientTuitionFragment extends Fragment {
 
     private FragmentClientTuitionBinding binding;
@@ -50,12 +47,9 @@ public class ClientTuitionFragment extends Fragment {
     public void onViewCreated(@NonNull View view, @Nullable Bundle savedInstanceState) {
         super.onViewCreated(view, savedInstanceState);
 
-        // Khởi tạo adapter
         adapter = new ClientTuitionAdapter(requireContext(), tuitionList);
         binding.lvTuition.setAdapter(adapter);
-        // Gán sự kiện tìm kiếm
         binding.btnSearch.setOnClickListener(v -> searchTuition());
-        // Gán sự kiện lọc trạng thái
         binding.chipGroup.setOnCheckedStateChangeListener((chipGroup, list) -> {
             if(!list.isEmpty()){
                 filterTuition(list.get(0));
@@ -63,7 +57,6 @@ public class ClientTuitionFragment extends Fragment {
         });
     }
 
-    // Hàm tìm kiếm học phí theo MSV
     private void searchTuition(){
         String studentCode = binding.etStudentCode.getText().toString().trim();
 
@@ -84,7 +77,6 @@ public class ClientTuitionFragment extends Fragment {
         loadTuition(studentCode);
     }
 
-    // Lấy danh sách học phí từ API
     private void loadTuition(String studentCode) {
 
         showStatus("Đang tải học phí...");
@@ -133,7 +125,6 @@ public class ClientTuitionFragment extends Fragment {
         });
     }
 
-    // Hàm hiển thị thông tin sinh viên
     private void showStudentInfo() {
         TuitionFee tuition = allTuitionList.get(0);
         String studentName = tuition.getStudentName();
@@ -146,7 +137,6 @@ public class ClientTuitionFragment extends Fragment {
         }
     }
 
-    // Hàm tính tổng học phí
     private void calculateTotal() {
 
         long totalDue = 0;
@@ -163,7 +153,6 @@ public class ClientTuitionFragment extends Fragment {
         binding.tvPaid.setText(formatMoney(totalPaid));
     }
 
-    // Hàm lọc học phí theo trạng thái
     private void filterTuition(int checkedId) {
         tuitionList.clear();
 
@@ -192,13 +181,11 @@ public class ClientTuitionFragment extends Fragment {
         }
     }
 
-    // Định dạng tiền
     private String formatMoney(long amount) {
         NumberFormat formatter = NumberFormat.getInstance(new Locale("vi", "VN"));
         return formatter.format(amount) + " đ";
     }
 
-    // Hiển thị hoặc ẩn kết quả
     private void showResult(boolean show) {
         int visibility = show ? View.VISIBLE : View.GONE;
         binding.tvStudentInfo.setVisibility(visibility);
@@ -207,7 +194,6 @@ public class ClientTuitionFragment extends Fragment {
         binding.lvTuition.setVisibility(visibility);
     }
 
-    // Hiển thị thông báo
     private void showStatus(String message) {
         binding.tvStatus.setText(message);
         binding.tvStatus.setVisibility(message.isEmpty() ? View.GONE : View.VISIBLE);

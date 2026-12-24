@@ -41,7 +41,6 @@ public class ClientFeedbackAdapter extends ArrayAdapter<FeedbackRequest> {
 
             MaterialCardView statusBadge = convertView.findViewById(R.id.status_badge);
 
-            // Loại phản hồi
             if ("HOC_PHI".equals(feedback.getRequestType())) {
                 tvType.setText("Học phí");
             } else {
@@ -51,7 +50,6 @@ public class ClientFeedbackAdapter extends ArrayAdapter<FeedbackRequest> {
             tvDate.setText(formatDate(feedback.getCreatedAt()));
             tvContent.setText(feedback.getContent());
 
-            // Trạng thái
             if ("DA_XU_LY".equals(feedback.getStatus())) {
                 tvStatus.setText("Đã xử lý");
                 tvStatus.setTextColor(Color.parseColor("#15803D"));
@@ -63,7 +61,6 @@ public class ClientFeedbackAdapter extends ArrayAdapter<FeedbackRequest> {
                 statusBadge.setCardBackgroundColor(Color.parseColor("#FEF3C7"));
             }
 
-            // Nội dung Admin trả lời
             String reply = feedback.getAdminReply();
 
             if (reply == null || reply.trim().isEmpty()) {

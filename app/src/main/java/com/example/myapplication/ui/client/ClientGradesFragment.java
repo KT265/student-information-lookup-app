@@ -23,9 +23,7 @@ import retrofit2.Call;
 import retrofit2.Callback;
 import retrofit2.Response;
 
-/**
- * Member 1 (feat/client): Placeholder screen for grade lookup.
- */
+
 public class ClientGradesFragment extends Fragment {
 
     private FragmentClientGradesBinding binding;
@@ -47,16 +45,13 @@ public class ClientGradesFragment extends Fragment {
     public void onViewCreated(@NonNull View view, @Nullable Bundle savedInstanceState) {
         super.onViewCreated(view, savedInstanceState);
 
-        // Khởi tạo adapter
         adapter = new ClientGradeAdapter(requireContext(), gradeList);
         binding.lvGrades.setAdapter(adapter);
 
-        // Gán sự kiện tìm kiếm
         binding.btnSearch.setOnClickListener(v -> searchGrades());
 
     }
 
-    // Hàm tìm điểm theo mã sinh viên
     private void searchGrades(){
         String studentCode = binding.etStudentCode.getText().toString().trim();
         if(pendingCall != null){
@@ -76,7 +71,6 @@ public class ClientGradesFragment extends Fragment {
         loadGrades(studentCode);
     }
 
-    // Hàm lấy danh sách điểm từ API
     private void loadGrades(String studentCode){
         showStatus("Đang tải danh sách điểm...");
 
@@ -128,7 +122,6 @@ public class ClientGradesFragment extends Fragment {
         });
     }
 
-    // Hàm hiển thị thông tin sinh viên
     private void showStudentInfo(){
         Grade grade = gradeList.get(0);
         String studentName = grade.getStudentName();
@@ -142,7 +135,6 @@ public class ClientGradesFragment extends Fragment {
         binding.tvStudentCode.setText(grade.getStudentCode());
     }
 
-    // Hàm tính điểm GPA
     private void calculateAverage(){
         double totalScore = 0;
         int totalCredits = 0;
@@ -161,7 +153,6 @@ public class ClientGradesFragment extends Fragment {
         }
     }
 
-    // Hàm hiển thị hoặc ẩn kết quả
     private void showResult(boolean status){
         int visibility = status ? View.VISIBLE : View.GONE;
         binding.studentInfoPanel.setVisibility(visibility);
@@ -169,7 +160,6 @@ public class ClientGradesFragment extends Fragment {
         binding.gradeTable.setVisibility(visibility);
     }
 
-    // Hàm hiển thị thông báo
     private void showStatus(String message){
         binding.tvStatus.setText(message);
         binding.tvStatus.setVisibility(message.isEmpty() ? View.GONE : View.VISIBLE);

@@ -10,7 +10,6 @@
     android:padding="16dp"
     android:focusableInTouchMode="true">
 
-    <!-- Thanh tìm kiếm -->
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
@@ -60,7 +59,6 @@
 
     </LinearLayout>
 
-    <!-- Thông báo -->
     <TextView
         android:id="@+id/tv_status"
         android:layout_width="match_parent"
@@ -71,7 +69,6 @@
         android:textColor="@color/text_secondary"
         android:visibility="gone" />
 
-    <!-- Thông tin sinh viên -->
     <TextView
         android:id="@+id/tv_student_info"
         android:layout_width="match_parent"
@@ -83,7 +80,6 @@
         tools:visibility="visible"
         tools:text="Nguyễn Văn An - SV001" />
 
-    <!-- Tổng hợp học phí -->
     <LinearLayout
         android:id="@+id/summary_panel"
         android:layout_width="match_parent"
@@ -93,7 +89,6 @@
         android:visibility="gone"
         tools:visibility="visible">
 
-        <!-- Còn phải đóng -->
         <com.google.android.material.card.MaterialCardView
             android:layout_width="0dp"
             android:layout_height="wrap_content"
@@ -132,7 +127,6 @@
 
         </com.google.android.material.card.MaterialCardView>
 
-        <!-- Đã đóng -->
         <com.google.android.material.card.MaterialCardView
             android:layout_width="0dp"
             android:layout_height="wrap_content"
@@ -173,7 +167,6 @@
 
     </LinearLayout>
 
-    <!-- Bộ lọc trạng thái -->
     <HorizontalScrollView
         android:id="@+id/filter_panel"
         android:layout_width="match_parent"
@@ -237,7 +230,6 @@
 
     </HorizontalScrollView>
 
-    <!-- Danh sách học phí -->
     <ListView
         android:id="@+id/lv_tuition"
         android:layout_width="match_parent"

@@ -23,9 +23,7 @@ import retrofit2.Call;
 import retrofit2.Callback;
 import retrofit2.Response;
 
-/**
- * Member 1 (feat/client): Placeholder screen for exam schedule lookup.
- */
+
 public class ClientExamsFragment extends Fragment {
 
     private FragmentClientExamsBinding binding;
@@ -60,7 +58,6 @@ public class ClientExamsFragment extends Fragment {
         });
     }
 
-    // Hàm tìm sinh viên để lấy mã lớp
     private void searchExams(){
         String studentCode = binding.etStudentCode.getText().toString().trim();
 
@@ -115,7 +112,6 @@ public class ClientExamsFragment extends Fragment {
         });
     }
 
-    // Hàm lấy lịch thi theo mã lớp
     private void loadExams(String classCode){
         examCall = ApiClient.getClientApi().getExamSchedules(classCode);
         examCall.enqueue(new Callback<ApiResponse<List<ExamSchedule>>>() {

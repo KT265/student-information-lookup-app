@@ -18,9 +18,7 @@ import retrofit2.Call;
 import retrofit2.Callback;
 import retrofit2.Response;
 
-/**
- * Member 1 (feat/client): Placeholder screen for student detail.
- */
+
 public class ClientStudentDetailActivity extends AppCompatActivity {
 
     private ActivityClientStudentDetailBinding binding;
@@ -38,10 +36,8 @@ public class ClientStudentDetailActivity extends AppCompatActivity {
             return insets;
         });
 
-        // Sự kiện quay lại
         binding.btnBack.setOnClickListener(v -> finish());
 
-        // Nhận mã sinh viên từ màn hình danh sách
 
         String studentCode = getIntent().getStringExtra("student_code");
         if(!studentCode.isEmpty() && studentCode != null){
@@ -51,7 +47,6 @@ public class ClientStudentDetailActivity extends AppCompatActivity {
         }
     }
 
-    // Hàm lấy thông tin sinh viên chi tiết
     private void loadStudentDetail(String studentCode){
         showStatus("Đang tải dữ liệu sinh viên...");
 
@@ -87,7 +82,6 @@ public class ClientStudentDetailActivity extends AppCompatActivity {
             }
         });
     }
-    // Hàm hiển thị thông tin sinh viên
     private void showStudent(Student student){
         binding.tvAvatar.setText(student.getFullName().substring(0, 1).toUpperCase());
         binding.tvName.setText(safe(student.getFullName()));
@@ -100,7 +94,6 @@ public class ClientStudentDetailActivity extends AppCompatActivity {
         binding.tvPhone.setText(safe(student.getPhone()));
     }
 
-    // Hàm định dạng ngày tháng
     private String formatDate(String date) {
         if (date == null || date.trim().isEmpty()) {
             return "—";
@@ -113,7 +106,6 @@ public class ClientStudentDetailActivity extends AppCompatActivity {
         return date;
     }
 
-    // Hàm xử lý dữ liệu trống
     private String safe(String value){
         if (value == null || value.trim().isEmpty()) {
             return "—";
@@ -121,7 +113,6 @@ public class ClientStudentDetailActivity extends AppCompatActivity {
         return value;
     }
 
-    // Hàm hiển thị thông báo
     private void showStatus(String message) {
         binding.tvStatus.setText(message);
         binding.tvStatus.setVisibility(message.isEmpty() ? View.GONE : View.VISIBLE);

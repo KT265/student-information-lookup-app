@@ -42,13 +42,9 @@ public class ClientTuitionAdapter extends ArrayAdapter<TuitionFee> {
 
             MaterialCardView statusBadge = convertView.findViewById(R.id.status_badge);
 
-            // Tên khoản thu
             tvTitle.setText(tuitionFee.getTitle());
-            // Số tiền
             tvAmount.setText(formatMoney(tuitionFee.getAmount()));
-            // Hạn nộp
             tvDueDate.setText("Hạn nộp: " + formatDate(tuitionFee.getDueDate()));
-            // Trạng thái học phí
             String status = tuitionFee.getStatus();
 
             if ("DA_DONG".equals(status)) {

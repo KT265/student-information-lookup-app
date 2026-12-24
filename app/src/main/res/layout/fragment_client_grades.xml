@@ -10,7 +10,6 @@
     android:padding="16dp"
     android:focusableInTouchMode="true">
 
-    <!-- Tìm kiếm sinh viên -->
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
@@ -61,7 +60,6 @@
 
     </LinearLayout>
 
-    <!-- Thông báo -->
     <TextView
         android:id="@+id/tv_status"
         android:layout_width="match_parent"
@@ -72,7 +70,6 @@
         android:textColor="@color/text_secondary"
         android:visibility="gone" />
 
-    <!-- Thông tin sinh viên -->
     <com.google.android.material.card.MaterialCardView
         android:id="@+id/student_info_panel"
         android:layout_width="match_parent"
@@ -113,7 +110,6 @@
 
     </com.google.android.material.card.MaterialCardView>
 
-    <!-- Thống kê điểm -->
     <com.google.android.material.card.MaterialCardView
         android:id="@+id/summary_panel"
         android:layout_width="match_parent"
@@ -193,7 +189,6 @@
 
     </com.google.android.material.card.MaterialCardView>
 
-    <!-- Bảng điểm -->
     <com.google.android.material.card.MaterialCardView
         android:id="@+id/grade_table"
         android:layout_width="match_parent"
@@ -213,7 +208,6 @@
             android:layout_height="match_parent"
             android:orientation="vertical">
 
-            <!-- Tiêu đề bảng -->
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"

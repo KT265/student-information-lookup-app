@@ -17,7 +17,6 @@
         android:orientation="vertical"
         android:padding="16dp">
 
-        <!-- Tên khoản thu và trạng thái -->
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -57,7 +56,6 @@
 
         </LinearLayout>
 
-        <!-- Số tiền -->
         <TextView
             android:id="@+id/tv_amount"
             android:layout_width="match_parent"
@@ -68,7 +66,6 @@
             android:textStyle="bold"
             tools:text="5.000.000 đ" />
 
-        <!-- Hạn nộp -->
         <TextView
             android:id="@+id/tv_due_date"
             android:layout_width="match_parent"
