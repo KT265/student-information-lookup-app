@@ -13,9 +13,6 @@ import java.util.Locale;
 import okhttp3.ResponseBody;
 import retrofit2.Response;
 
-/**
- * Package-private helpers for Retrofit error parsing and score formatting.
- */
 final class ApiErrorUtils {
 
     private static final Gson GSON = new Gson();
@@ -39,7 +36,6 @@ final class ApiErrorUtils {
                 return parsed.getMessage().trim();
             }
         } catch (Exception ignored) {
-            // Fall back to HTTP code message if error body is non-JSON or unreadable
         }
         return fallback;
     }

@@ -32,9 +32,6 @@ import retrofit2.Call;
 import retrofit2.Callback;
 import retrofit2.Response;
 
-/**
- * Member 2 (feat/admin-academic): Admin Login wired to POST /api/admin/login and AdminSession.
- */
 public class AdminLoginActivity extends AppCompatActivity {
 
     private static final String PERMISSION_ACCESS_LOCAL_NETWORK = "android.permission.ACCESS_LOCAL_NETWORK";

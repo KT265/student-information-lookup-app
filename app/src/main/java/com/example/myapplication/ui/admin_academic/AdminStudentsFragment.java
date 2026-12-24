@@ -32,9 +32,6 @@ import retrofit2.Call;
 import retrofit2.Callback;
 import retrofit2.Response;
 
-/**
- * Member 2 (feat/admin-academic): Admin Students List wired to Retrofit CRUD & search.
- */
 public class AdminStudentsFragment extends Fragment {
 
     public static final String EXTRA_IS_EDIT = "extra_is_edit";

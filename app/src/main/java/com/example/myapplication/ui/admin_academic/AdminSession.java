@@ -8,9 +8,6 @@ import androidx.annotation.Nullable;
 
 import com.example.myapplication.model.Admin;
 
-/**
- * Member 2 (feat/admin-academic): SharedPreferences session helper for Admin login state.
- */
 public final class AdminSession {
 
     public static final String PREF_NAME = "admin_session";

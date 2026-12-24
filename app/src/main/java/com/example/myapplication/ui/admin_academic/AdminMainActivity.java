@@ -17,9 +17,6 @@ import com.example.myapplication.ui.admin_finance.AdminFeedbackFragment;
 import com.example.myapplication.ui.admin_finance.AdminTuitionFragment;
 import com.example.myapplication.ui.client.ClientMainActivity;
 
-/**
- * Member 2 (feat/admin-academic): Admin shell hosting 5 tabs across admin_academic & admin_finance.
- */
 public class AdminMainActivity extends AppCompatActivity {
 
     private ActivityAdminMainBinding binding;

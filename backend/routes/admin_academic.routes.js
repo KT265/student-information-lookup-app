@@ -4,25 +4,6 @@ const router = express.Router();
 const pool = require('../config/db');
 const { ok, fail } = require('../utils/response');
 
-/**
- * ============================================================================
- * Member 2 (feat/admin-academic) — Mounted at /api/admin
- * Endpoints:
- *   GET    /api/admin/academic/_status             — Health status
- *   POST   /api/admin/login                        — Đăng nhập Admin (SHA2-256)
- *   GET    /api/admin/classes                      — Danh sách lớp (dropdown)
- *   GET    /api/admin/subjects                     — Danh sách môn học (dropdown)
- *   GET    /api/admin/students?q=keyword           — Danh sách sinh viên
- *   POST   /api/admin/students                     — Thêm sinh viên
- *   PUT    /api/admin/students/:studentCode        — Cập nhật sinh viên
- *   DELETE /api/admin/students/:studentCode        — Xóa sinh viên
- *   GET    /api/admin/grades?student_code=SV001    — Danh sách điểm
- *   POST   /api/admin/grades                       — Nhập điểm mới
- *   PUT    /api/admin/grades/:gradeId              — Sửa điểm
- *   DELETE /api/admin/grades/:gradeId              — Xóa điểm
- * ============================================================================
- */
-
 const VALID_GENDERS = new Set(['Nam', 'Nữ', 'Khác']);
 
 function parseStrictNumber(val) {
@@ -161,7 +142,6 @@ router.get('/academic/_status', (req, res) => {
   return ok(res, { owner: 'Member 2 (feat/admin-academic)' }, 'Admin academic routes skeleton ready');
 });
 
-// 1. POST /api/admin/login
 router.post('/login', async (req, res) => {
   try {
     const { username, password } = req.body || {};
@@ -208,7 +188,6 @@ router.post('/login', async (req, res) => {
   }
 });
 
-// 2. GET /api/admin/classes
 router.get('/classes', async (req, res) => {
   try {
     const [rows] = await pool.query(
@@ -221,7 +200,6 @@ router.get('/classes', async (req, res) => {
   }
 });
 
-// 3. GET /api/admin/subjects
 router.get('/subjects', async (req, res) => {
   try {
     const [rows] = await pool.query(
@@ -234,7 +212,6 @@ router.get('/subjects', async (req, res) => {
   }
 });
 
-// 4. GET /api/admin/students
 router.get('/students', async (req, res) => {
   try {
     const keyword = typeof req.query.q === 'string' ? req.query.q.trim() : '';
@@ -269,7 +246,6 @@ router.get('/students', async (req, res) => {
   }
 });
 
-// 5. POST /api/admin/students
 router.post('/students', async (req, res) => {
   try {
     const { student_code, full_name, dob, gender, class_code, email, phone } = req.body || {};
@@ -354,7 +330,6 @@ router.post('/students', async (req, res) => {
   }
 });
 
-// 6. PUT /api/admin/students/:studentCode
 router.put('/students/:studentCode', async (req, res) => {
   try {
     const studentCode =
@@ -437,7 +412,6 @@ router.put('/students/:studentCode', async (req, res) => {
   }
 });
 
-// 7. DELETE /api/admin/students/:studentCode
 router.delete('/students/:studentCode', async (req, res) => {
   try {
     const studentCode =
@@ -462,7 +436,6 @@ router.delete('/students/:studentCode', async (req, res) => {
   }
 });
 
-// 8. GET /api/admin/grades
 router.get('/grades', async (req, res) => {
   try {
     const studentCode =
@@ -501,7 +474,6 @@ router.get('/grades', async (req, res) => {
   }
 });
 
-// 9. POST /api/admin/grades
 router.post('/grades', async (req, res) => {
   try {
     const { student_code, subject_id, score } = req.body || {};
@@ -558,7 +530,6 @@ router.post('/grades', async (req, res) => {
   }
 });
 
-// 10. PUT /api/admin/grades/:gradeId
 router.put('/grades/:gradeId', async (req, res) => {
   try {
     const gradeId = parsePositiveIntParam(req.params.gradeId);
@@ -628,7 +599,6 @@ router.put('/grades/:gradeId', async (req, res) => {
   }
 });
 
-// 11. DELETE /api/admin/grades/:gradeId
 router.delete('/grades/:gradeId', async (req, res) => {
   try {
     const gradeId = parsePositiveIntParam(req.params.gradeId);

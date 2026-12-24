@@ -19,9 +19,6 @@ import retrofit2.http.PUT;
 import retrofit2.http.Path;
 import retrofit2.http.Query;
 
-/**
- * Member 2 (feat/admin-academic): Admin login, Student CRUD, Grade CRUD, Classes/Subjects dropdowns.
- */
 public interface AdminAcademicApi {
 
     @POST("admin/login")
